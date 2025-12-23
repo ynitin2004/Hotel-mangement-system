@@ -1,4 +1,4 @@
-# Restaurant Management System - Samrudhi 👨‍🍳
+# Restaurant Management System 👨
 
 A comprehensive and `free to use` restaurant management system designed to streamline operations, enhance customer experience, and optimize resource management.
 
